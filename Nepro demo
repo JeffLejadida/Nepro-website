@@ -33,7 +33,7 @@
         }
         
         .container {
-            width: 90%;
+            width: 95%;
             max-width: 1200px;
             margin: 0 auto;
             padding: 0 15px;
@@ -246,7 +246,7 @@
             right: 15px;
             font-size: 1.5rem;
             cursor: pointer;
-            color: var(--gray);
+            color: var(--blue);
         }
         
         .close-modal:hover {
